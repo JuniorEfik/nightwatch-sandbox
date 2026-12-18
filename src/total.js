@@ -6,7 +6,6 @@
  * @returns {number}
  */
 export function orderTotal(lines) {
-  return lines
-    .map((line) => Math.round(line.amountCents))
-    .reduce((sum, value) => sum + value, 0);
+  const sum = lines.reduce((sum, line) => sum + line.amountCents, 0);
+  return Math.round(sum);
 }
