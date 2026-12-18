@@ -1,0 +1,16 @@
+{
+  "name": "nightwatch-sandbox",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Throwaway target repository for Nightwatch autonomous night-shift qualification tests.",
+  "scripts": {
+    "test": "node --test",
+    "lint": "node --check src/total.js && node --check src/format.js",
+    "typecheck": "node --check src/total.js && node --check src/format.js",
+    "build": "node --check src/total.js && node --check src/format.js"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
