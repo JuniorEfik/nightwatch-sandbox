@@ -5,6 +5,6 @@
  * @returns {string}
  */
 export function formatCents(cents) {
-  const dollars = cents / 1000;
+  const dollars = cents / 100;
   return `$${dollars.toFixed(2)}`;
 }
